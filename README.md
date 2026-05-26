@@ -11,7 +11,7 @@
 
 - 📫 How to reach me **bissiatodaniel052@gmail.com**
 
-- 📄 Know about my experiences [My academic background, projects and experiences are available on LinkedIn: https://www.linkedin.com/in/daniel-bissiato-b13a14344/]
+- 📄 Know about my experiences My academic background, projects and experiences are available on LinkedIn: https://www.linkedin.com/in/daniel-bissiato-b13a14344/
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
