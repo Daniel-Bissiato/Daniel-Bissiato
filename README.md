@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Daniel</h1>
 <h3 align="center">Data Science student at FIAP | Python | SQL | Data Analysis</h3>
 
-- 🔭 I’m currently working in [Serenatto Sales Data Analysis](https://github.com/Daniel-Bissiato/serenatto),[Space Connect - FIAP Global Solution 2026](https://github.com/Daniel-Bissiato/global-solution2k26) and other projects (available here on my profile).
+- 🔭 I’m currently working in [Serenatto Sales Data Analysis](https://github.com/Daniel-Bissiato/serenatto), [Space Connect - FIAP Global Solution 2026](https://github.com/Daniel-Bissiato/global-solution2k26) and other projects (available here on my profile).
 
 - 🌱 I’m currently learning **Python for Data Science, SQL, Machine Learning, Data Visualization**
 
